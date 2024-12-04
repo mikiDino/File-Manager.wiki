@@ -31,8 +31,19 @@ Repository: [Backpack/FileManager](https://github.com/Laravel-Backpack/FileManag
 - Easy CRUD operations for files and folders.
 
 ### Installation
-Install Backpack with the file manager package:
-```bash
-composer require backpack/filemanager
+1. Install Backpack with the file manager package:
+    ```bash
+    composer require backpack/filemanager
 
+### 5. Templates File Manager
+**Template**: [Html && CSS](https://www.bootdey.com/snippets/tagged/file-manager)
+
+1. template
+![image](https://github.com/user-attachments/assets/c36138be-ea00-438a-8137-fd906b99bc68)
+
+2. template
+![image](https://github.com/user-attachments/assets/13e8bb66-fdf9-40a3-9125-6526b52fd221)
+
+### Comments
+- I can add them to the checkbox and dropdown
 
